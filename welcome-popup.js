@@ -3,7 +3,7 @@
    Never opens while the registration form is on screen. */
 (function () {
   var KEY = 'mn_welcome_seen_v1';
-  var WA = 'https://wa.me/201129402291?text=' + encodeURIComponent('السلام عليكم، أرغب في حجز الحصة التجريبية المجانية.');
+  var WA = 'https://wa.me/201129402291?text=' + encodeURIComponent('السلام عليكم، أرغب في الاستفسار عن الحصص.');
   var shown = false, due = false, overlay = null, lastFocus = null;
 
   function seen() {
@@ -66,15 +66,15 @@
     overlay.innerHTML = ''
       + '<div class="mnw-card">'
       + '  <button type="button" class="mnw-close" aria-label="إغلاق">&times;</button>'
-      + '  <p class="mnw-eyebrow">الحصة الأولى مجانية</p>'
-      + '  <h2 class="mnw-title" id="mnw-title">ابدأ بحصة تجريبية مجانية</h2>'
+      + '  <p class="mnw-eyebrow">حصص خاصة أونلاين</p>'
+      + '  <h2 class="mnw-title" id="mnw-title">ابدأ رحلتك مع القرآن</h2>'
       + '  <p class="mnw-text">حصة خاصة مع محفظ مؤهل، تناسب مستواك ومواعيدك.</p>'
       + '  <a class="mnw-cta" href="' + WA + '" target="_blank" rel="noopener noreferrer">'
       + '    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'
       + '      <path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.64-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.19-.24-.58-.49-.5-.67-.5-.17 0-.37-.02-.57-.02s-.52.07-.79.37c-.27.3-1.04 1.01-1.04 2.46 0 1.45 1.06 2.85 1.21 3.05.15.2 2.08 3.32 5.06 4.53 2.98 1.2 2.98.8 3.52.75.54-.05 1.75-.71 2-1.4.25-.69.25-1.28.17-1.4-.07-.13-.27-.2-.57-.35z"/>'
       + '      <path d="M12.04 2C6.6 2 2.18 6.42 2.18 11.86c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.8 9.8 0 0 0 4.69 1.19h.01c5.43 0 9.85-4.42 9.85-9.86C21.9 6.42 17.47 2 12.04 2zm0 17.94h-.01a8.2 8.2 0 0 1-4.17-1.14l-.3-.18-3.1.81.83-3.02-.2-.31a8.15 8.15 0 0 1-1.25-4.24c0-4.52 3.68-8.19 8.2-8.19 2.19 0 4.25.86 5.8 2.4a8.13 8.13 0 0 1 2.4 5.79c0 4.52-3.68 8.19-8.2 8.19z"/>'
       + '    </svg>'
-      + '    <span>احجز الحصة المجانية على واتساب</span>'
+      + '    <span>تواصل معنا على واتساب</span>'
       + '  </a>'
       + '  <div><button type="button" class="mnw-skip">مش دلوقتي</button></div>'
       + '</div>';
